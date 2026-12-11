@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MASTEVO · Terms of Use</title>
+<meta name="description" content="MASTEVO Terms of Use: what is free, how MASTEVO Pro works, and payments, cancellation and refunds through Google Play.">
+<meta name="theme-color" content="#0A0A0C">
+<link rel="canonical" href="https://mastevo.app/terms/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap">
+<style>
+  :root {
+    --grafito: #0A0A0C;
+    --tarjeta: #151519;
+    --hueso: #F5F3EF;
+    --suave: #B9B8BF;
+    --tenue: #8E8D95;
+    --record: #FF4433;
+    --optimo: #35D6BE;
+    --linea: rgba(245, 243, 239, 0.1);
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--grafito);
+    color: var(--hueso);
+    font-family: "Rubik", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    padding: max(20px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+  /* El logotipo dibujado, como en la portada: la M partida y el resto en blanco. */
+  .brand { display: inline-flex; text-decoration: none; }
+  .brand .wm { height: 18px; width: auto; display: block; }
+  .langs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .langs button {
+    font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+    color: var(--suave); background: transparent; border: 1px solid var(--linea);
+    border-radius: 999px; padding: 4px 11px;
+  }
+  .langs button[aria-pressed="true"] { color: var(--grafito); background: var(--hueso); border-color: var(--hueso); }
+  h1 { font-size: clamp(26px, 6vw, 36px); line-height: 1.15; margin: 0 0 6px; text-wrap: balance; }
+  .date { color: var(--tenue); font-size: 14px; margin: 0 0 24px; }
+  .lead { font-size: 18px; color: var(--hueso); margin: 0 0 28px; padding: 16px 18px; background: var(--tarjeta); border-radius: 14px; border-left: 3px solid var(--optimo); }
+  h2 { font-size: 18px; margin: 32px 0 8px; }
+  p, li { color: var(--suave); }
+  ul { padding-left: 20px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  strong { color: var(--hueso); font-weight: 600; }
+  a { color: var(--optimo); }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--linea); color: var(--tenue); font-size: 14px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/" aria-label="MASTEVO"><svg class="wm" aria-hidden="true" viewBox="0 0 411 64" >
+      <defs><clipPath id="wmRightP" clipPathUnits="userSpaceOnUse"><rect x="30" y="-10" width="40" height="90"/></clipPath></defs>
+      <g fill="none" stroke="#F5F3EF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 60V22L30 48L56 4V60"/>
+        <path d="M4 60V22L30 48L56 4V60" stroke="#FF4433" clip-path="url(#wmRightP)"/>
+        <g transform="translate(70 0)"><path d="M4 60L26 4L48 60M13 42H39"/></g>
+        <g transform="translate(131 0)"><path d="M34 13C32 7 27 4 20 4C11 4 6 9 6 17C6 25 12 28 20 32C28 36 34 39 34 47C34 55 28 60 19 60C11 60 6 56 5 50"/></g>
+        <g transform="translate(179 0)"><path d="M4 4H44M24 4V60"/></g>
+        <g transform="translate(241 0)"><path d="M36 4H6V60H36M6 32H30"/></g>
+        <g transform="translate(291 0)"><path d="M4 4L27 60L50 4"/></g>
+        <g transform="translate(355 0)"><ellipse cx="28" cy="32" rx="24" ry="28"/></g>
+      </g>
+    </svg></a>
+    <nav class="langs" aria-label="Idioma / Language">
+      <button type="button" data-lang="es">Español</button>
+      <button type="button" data-lang="en">English</button>
+      <button type="button" data-lang="fr">Français</button>
+      <button type="button" data-lang="pt">Português</button>
+      <button type="button" data-lang="de">Deutsch</button>
+    </nav>
+  </header>
+
+  <!-- ESPAÑOL -->
+  <article lang="es" data-lang="es" hidden>
+    <h1>Términos de uso de MASTEVO</h1>
+    <p class="date">Última actualización: 10 de diciembre de 2026</p>
+    <p class="lead">MASTEVO es gratis para registrar tus entrenamientos. MASTEVO Pro se paga en Google Play, se cancela cuando quieras y, si lo dejas, no se borra nada.</p>
+
+    <h2>Quién ofrece MASTEVO</h2>
+    <p>MASTEVO es una aplicación para registrar entrenamientos de gimnasio, ofrecida por su desarrollador, <strong>MASTEVO</strong>. Contacto: <a href="mailto:info@mastevo.app">info@mastevo.app</a>.</p>
+    <p>Al descargar o usar la app aceptas estos términos. Si no estás de acuerdo, no la uses. Las compras se hacen en Google Play, así que también se aplican sus condiciones (las Condiciones de Servicio de Google Play).</p>
+
+    <h2>Qué es MASTEVO</h2>
+    <p>Sirve para apuntar tus series, ver tus récords y seguir tu progreso. No necesita cuenta: todo lo que apuntas se guarda en tu móvil (lo explica la <a href="/privacy/#es">política de privacidad</a>). Para usarla necesitas un móvil Android compatible y, para comprar Pro, una cuenta de Google Play.</p>
+
+    <h2>Salud y seguridad</h2>
+    <p><strong>MASTEVO no es un servicio médico ni sustituye a un profesional.</strong></p>
+    <ul>
+      <li>Las cifras que calcula la app (máximos estimados como el 1RM, sugerencias de peso y repeticiones, el aviso «Sin mejorar» y sus explicaciones, la calculadora de discos o las medias de cardio) son estimaciones a partir de lo que apuntas. Pueden no ser exactas.</li>
+      <li>Escucha a tu cuerpo, calienta, cuida la técnica y no levantes pesos que no puedas controlar. Si tienes una lesión, una enfermedad o dudas, consulta antes a un médico o a un entrenador cualificado.</li>
+      <li>Entrenas bajo tu propia responsabilidad.</li>
+      <li>MASTEVO no está pensada para menores de 16 años.</li>
+    </ul>
+
+    <h2>Gratis y MASTEVO Pro</h2>
+    <p>La versión gratis no caduca y permite, entre otras cosas, registrar entrenamientos, ver tus récords y tu historial, y tu progreso de los últimos 30 días. MASTEVO Pro desbloquea funciones extra, como tu progreso desde el primer día, saber por qué te has estancado, las copias automáticas, los ajustes propios de cada ejercicio, más temas y rutinas sin límite. La lista actual de lo que es gratis y lo que es Pro está siempre en la ventana de Pro de la app.</p>
+    <ul>
+      <li><strong>Mensual y anual:</strong> suscripciones que se renuevan solas al final de cada periodo, al mismo precio, hasta que las canceles.</li>
+      <li><strong>Vitalicio:</strong> un solo pago que te da Pro para siempre, sin renovaciones. «Para siempre» significa mientras MASTEVO exista, con la misma cuenta de Google con la que lo compraste.</li>
+    </ul>
+    <p>Google Play te muestra los precios en tu moneda, con los impuestos que correspondan, antes de que confirmes la compra. El precio que pagas es el que ves en ese momento.</p>
+    <p><strong>Ofertas.</strong> A veces habrá precios de oferta por tiempo limitado, como la oferta de lanzamiento del vitalicio (hasta el 31 de marzo de 2027). Cuando una oferta acaba, quien ya compró conserva lo que compró, y quien compre después paga el precio normal.</p>
+    <p>Si un plan incluye una prueba gratis, la ventana de Pro y Google Play te dirán cuántos días dura; si no la cancelas antes de que acabe, empieza el cobro.</p>
+
+    <h2>Pago, renovación y cancelación</h2>
+    <ul>
+      <li>Cobra Google Play, con el método de pago de tu cuenta. Nosotros nunca vemos tus datos de pago.</li>
+      <li>Las suscripciones se renuevan automáticamente y se cobran al empezar cada periodo.</li>
+      <li>Puedes cancelar cuando quieras en Google Play › Pagos y suscripciones › Suscripciones, o desde «Gestionar suscripción» en la ventana de Pro. Al cancelar, sigues con Pro hasta el final del periodo pagado y después no se renueva. Borrar la app no cancela la suscripción.</li>
+      <li>Si cambiamos el precio de una suscripción, Google Play te avisará antes de que se aplique, y podrás cancelarla.</li>
+    </ul>
+
+    <h2>Cambiar de plan</h2>
+    <ul>
+      <li><strong>De mensual a anual:</strong> se cobra el año ese mismo día, y los días que te quedaban del mes se suman al final.</li>
+      <li><strong>De anual a mensual:</strong> sigues con el anual hasta que acaba; ese día empieza el mensual. Al hacer el cambio no se cobra nada.</li>
+      <li><strong>De una suscripción al vitalicio:</strong> es una compra aparte. Después tienes que cancelar la suscripción en Google Play para que no se renueve; lo que ya pagaste de ella no se devuelve automáticamente.</li>
+    </ul>
+
+    <h2>Devoluciones y tus derechos</h2>
+    <ul>
+      <li>Las devoluciones de las compras hechas en Google Play se piden en Google Play, según su política de reembolsos: en las primeras 48 horas suele bastar con pedirlo allí. Pasado ese plazo, o si algo no funciona, escríbenos a <a href="mailto:info@mastevo.app">info@mastevo.app</a> con el número de pedido (empieza por «GPA.») y el ID de soporte que verás en Ajustes › MASTEVO, y lo estudiaremos.</li>
+      <li>Si pagaste y no tienes Pro, pulsa «Restaurar compra» en la ventana de Pro con la misma cuenta de Google. Si sigue sin funcionar, escríbenos con el número de pedido: te activaremos Pro o te devolveremos el dinero.</li>
+      <li><strong>Derecho de desistimiento.</strong> Pro es contenido digital que se activa al momento. Si eres consumidor en la Unión Europea, tienes 14 días para desistir de la compra, salvo que al comprar hayas aceptado expresamente que Pro se active en ese momento y reconocido que por eso pierdes ese derecho, como prevé la ley.</li>
+      <li>Si eres consumidor, conservas todos los derechos que te da la ley de tu país, incluida la garantía de que Pro funciona como se describe. Nada de estos términos los limita.</li>
+    </ul>
+
+    <h2>Tus datos y copias de seguridad</h2>
+    <ul>
+      <li>Tus entrenamientos están solo en tu móvil y nosotros no tenemos ninguna copia. Si pierdes el móvil, lo borras o desinstalas la app sin una copia, no podremos recuperarlos. Haz copias con regularidad (a mano gratis, automáticas con Pro) y guárdalas en un sitio seguro.</li>
+      <li>Si dejas de tener Pro, no se borra nada: lo de Pro se vuelve a bloquear, pero tus datos siguen ahí y vuelven a verse si vuelves a Pro.</li>
+      <li>Importar desde otras apps (Strong, Hevy o FitNotes) es una ayuda: según el archivo, puede que algún dato no pase exactamente igual. Esos nombres son marcas de sus dueños; MASTEVO no tiene relación con ellos.</li>
+    </ul>
+
+    <h2>Uso de la app</h2>
+    <p>Te damos permiso para usar MASTEVO en tus dispositivos, para tu uso personal. Ese permiso no es exclusivo ni se puede ceder. No está permitido:</p>
+    <ul>
+      <li>copiar, modificar, descompilar o redistribuir la app, salvo en lo que la ley lo permita;</li>
+      <li>saltarse o desactivar el sistema de compras para usar Pro sin pagarlo;</li>
+      <li>usar la app para algo ilegal.</li>
+    </ul>
+    <p>Lo que apuntas (tus entrenamientos, notas y fotos) es tuyo.</p>
+
+    <h2>Propiedad intelectual</h2>
+    <p>El nombre MASTEVO, su logotipo, el diseño de la app y sus textos son nuestros. La app incluye además componentes de terceros (como bibliotecas de código abierto y la tipografía Rubik), que pertenecen a sus autores y se usan según sus licencias.</p>
+
+    <h2>Cambios en la app</h2>
+    <p>Mejoramos MASTEVO con actualizaciones, y las funciones pueden cambiar. Si alguna vez quitáramos algo importante de Pro, te avisaríamos antes. Si algún día dejáramos de ofrecer MASTEVO, lo anunciaríamos con al menos 30 días de antelación en la app o en mastevo.app; siempre podrás exportar tus datos en JSON o CSV.</p>
+    <p>Hacemos lo posible para que la app funcione bien, pero no podemos garantizar que no tenga ningún fallo ni que funcione en todos los móviles.</p>
+
+    <h2>Responsabilidad</h2>
+    <p>MASTEVO se ofrece tal cual. En la medida en que la ley lo permita, no respondemos de lesiones o daños por entrenar, de decisiones tomadas a partir de las cifras de la app ni de la pérdida de datos de los que no hayas hecho copia. Esto no limita nuestra responsabilidad en los casos en que la ley no permite limitarla (por ejemplo, daños causados con dolo o negligencia grave), ni tus derechos como consumidor.</p>
+
+    <h2>Cambios en estos términos</h2>
+    <p>Si cambian, actualizaremos esta página y su fecha. Si el cambio es importante, también lo diremos en la app o en la web antes de que se aplique. Si no estás de acuerdo, puedes dejar de usar la app y cancelar tu suscripción.</p>
+
+    <h2>Ley aplicable y reclamaciones</h2>
+    <p>Estos términos se rigen por la ley española. Si eres consumidor, también te protegen las normas obligatorias del país donde vives, y puedes reclamar ante los tribunales de tu domicilio. Antes de nada, escríbenos a <a href="mailto:info@mastevo.app">info@mastevo.app</a>: casi todo se arregla así.</p>
+
+    <h2>Contacto</h2>
+    <p><a href="mailto:info@mastevo.app">info@mastevo.app</a></p>
+  </article>
+
+  <!-- ENGLISH -->
+  <article lang="en" data-lang="en" hidden>
+    <h1>MASTEVO Terms of Use</h1>
+    <p class="date">Last updated: December 10, 2026</p>
+    <p class="lead">MASTEVO is free for logging your workouts. MASTEVO Pro is paid through Google Play, you can cancel it anytime and, if you leave it, nothing is deleted.</p>
+
+    <h2>Who offers MASTEVO</h2>
+    <p>MASTEVO is an app for logging gym workouts, offered by its developer, <strong>MASTEVO</strong>. Contact: <a href="mailto:info@mastevo.app">info@mastevo.app</a>.</p>
+    <p>By downloading or using the app you accept these terms. If you don't agree, don't use it. Purchases are made in Google Play, so its terms (the Google Play Terms of Service) also apply.</p>
+
+    <h2>What MASTEVO is</h2>
+    <p>It lets you log your sets, see your records and follow your progress. It needs no account: everything you log is stored on your phone (the <a href="/privacy/#en">privacy policy</a> explains it). You need a compatible Android phone and, to buy Pro, a Google Play account.</p>
+
+    <h2>Health and safety</h2>
+    <p><strong>MASTEVO is not a medical service and does not replace a professional.</strong></p>
+    <ul>
+      <li>The figures the app works out (estimated maxes such as your 1RM, weight and rep suggestions, the “No progress” warning and its explanations, the plate calculator or cardio averages) are estimates based on what you log. They may not be exact.</li>
+      <li>Listen to your body, warm up, mind your technique and don't lift weights you can't control. If you have an injury, an illness or any doubts, ask a doctor or a qualified trainer first.</li>
+      <li>You train at your own risk.</li>
+      <li>MASTEVO is not intended for anyone under 16.</li>
+    </ul>
+
+    <h2>Free and MASTEVO Pro</h2>
+    <p>The free version never expires and lets you, among other things, log workouts, see your records and history, and your progress over the last 30 days. MASTEVO Pro unlocks extra features, such as your progress since day one, knowing why you've stalled, automatic backups, per-exercise settings, more themes and unlimited routines. The current list of what's free and what's Pro is always in the app's Pro screen.</p>
+    <ul>
+      <li><strong>Monthly and yearly:</strong> subscriptions that renew automatically at the end of each period, at the same price, until you cancel.</li>
+      <li><strong>Lifetime:</strong> a single payment that gives you Pro forever, with no renewals. “Forever” means for as long as MASTEVO exists, with the same Google account you bought it with.</li>
+    </ul>
+    <p>Google Play shows you the prices in your currency, with any applicable taxes, before you confirm the purchase. The price you pay is the one you see at that moment.</p>
+    <p><strong>Offers.</strong> There may sometimes be limited-time prices, such as the lifetime launch offer (until March 31, 2027). When an offer ends, anyone who already bought keeps what they bought, and anyone buying later pays the regular price.</p>
+    <p>If a plan includes a free trial, the Pro screen and Google Play will tell you how many days it lasts; if you don't cancel before it ends, charging starts.</p>
+
+    <h2>Payment, renewal and cancellation</h2>
+    <ul>
+      <li>Google Play charges you, with the payment method on your account. We never see your payment details.</li>
+      <li>Subscriptions renew automatically and are charged at the start of each period.</li>
+      <li>You can cancel anytime in Google Play › Payments &amp; subscriptions › Subscriptions, or from “Manage subscription” in the Pro screen. When you cancel, you keep Pro until the end of the period you paid for, and then it doesn't renew. Deleting the app doesn't cancel the subscription.</li>
+      <li>If we change the price of a subscription, Google Play will let you know before it applies, and you can cancel it.</li>
+    </ul>
+
+    <h2>Switching plans</h2>
+    <ul>
+      <li><strong>From monthly to yearly:</strong> the year is charged that same day, and the days left in your month are added at the end.</li>
+      <li><strong>From yearly to monthly:</strong> you keep yearly until it ends; monthly starts that day. Nothing is charged when you switch.</li>
+      <li><strong>From a subscription to lifetime:</strong> it's a separate purchase. Afterwards you need to cancel the subscription in Google Play so it doesn't renew; what you already paid for it isn't refunded automatically.</li>
+    </ul>
+
+    <h2>Refunds and your rights</h2>
+    <ul>
+      <li>Refunds for purchases made in Google Play are requested in Google Play, under its refund policy: within the first 48 hours, asking there is usually enough. After that, or if something doesn't work, write to us at <a href="mailto:info@mastevo.app">info@mastevo.app</a> with the order number (it starts with “GPA.”) and the Support ID you'll find in Settings › MASTEVO, and we'll look into it.</li>
+      <li>If you paid and don't have Pro, tap “Restore purchase” in the Pro screen with the same Google account. If it still doesn't work, write to us with the order number: we'll activate Pro for you or refund your money.</li>
+      <li><strong>Right of withdrawal.</strong> Pro is digital content that is activated immediately. If you are a consumer in the European Union, you have 14 days to withdraw from the purchase, unless, when buying, you expressly agreed to Pro being activated straight away and acknowledged that you therefore lose that right, as the law provides.</li>
+      <li>If you are a consumer, you keep all the rights the law of your country gives you, including the guarantee that Pro works as described. Nothing in these terms limits them.</li>
+    </ul>
+
+    <h2>Your data and backups</h2>
+    <ul>
+      <li>Your workouts are only on your phone, and we don't have any copy. If you lose your phone, wipe it or uninstall the app without a backup, we can't recover them. Make backups regularly (manual ones for free, automatic ones with Pro) and keep them somewhere safe.</li>
+      <li>If you stop having Pro, nothing is deleted: the Pro features lock again, but your data stays and shows again if you go back to Pro.</li>
+      <li>Importing from other apps (Strong, Hevy or FitNotes) is a convenience: depending on the file, some data may not carry over exactly. Those names are trademarks of their owners; MASTEVO is not affiliated with them.</li>
+    </ul>
+
+    <h2>Using the app</h2>
+    <p>We give you permission to use MASTEVO on your devices, for your personal use. This permission is non-exclusive and non-transferable. You may not:</p>
+    <ul>
+      <li>copy, modify, decompile or redistribute the app, except as far as the law allows;</li>
+      <li>bypass or disable the purchase system to use Pro without paying for it;</li>
+      <li>use the app for anything illegal.</li>
+    </ul>
+    <p>What you log (your workouts, notes and photos) is yours.</p>
+
+    <h2>Intellectual property</h2>
+    <p>The MASTEVO name, its logo, the app's design and its texts are ours. The app also includes third-party components (such as open-source libraries and the Rubik typeface), which belong to their authors and are used under their licences.</p>
+
+    <h2>Changes to the app</h2>
+    <p>We improve MASTEVO with updates, and features may change. If we ever removed something important from Pro, we would tell you beforehand. If we ever stopped offering MASTEVO, we would announce it at least 30 days in advance in the app or at mastevo.app; you can always export your data as JSON or CSV.</p>
+    <p>We do our best for the app to work well, but we can't guarantee it is free of bugs or works on every phone.</p>
+
+    <h2>Liability</h2>
+    <p>MASTEVO is provided as is. As far as the law allows, we are not liable for injuries or harm from training, for decisions made based on the app's figures, or for the loss of data you haven't backed up. This doesn't limit our liability where the law doesn't allow it to be limited (for example, harm caused intentionally or through gross negligence), nor your rights as a consumer.</p>
+
+    <h2>Changes to these terms</h2>
+    <p>If they change, we'll update this page and its date. If the change is important, we'll also say so in the app or on the website before it applies. If you don't agree, you can stop using the app and cancel your subscription.</p>
+
+    <h2>Governing law and claims</h2>
+    <p>These terms are governed by Spanish law. If you are a consumer, you are also protected by the mandatory rules of the country where you live, and you can bring a claim before the courts where you live. First of all, write to us at <a href="mailto:info@mastevo.app">info@mastevo.app</a>: almost everything gets sorted out that way.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:info@mastevo.app">info@mastevo.app</a></p>
+  </article>
+
+  <!-- FRANÇAIS -->
+  <article lang="fr" data-lang="fr" hidden>
+    <h1>Conditions d'utilisation de MASTEVO</h1>
+    <p class="date">Dernière mise à jour : 10 décembre 2026</p>
+    <p class="lead">MASTEVO est gratuite pour noter tes entraînements. MASTEVO Pro se paie sur Google Play, se résilie quand tu veux et, si tu l'arrêtes, rien n'est supprimé.</p>
+
+    <h2>Qui propose MASTEVO</h2>
+    <p>MASTEVO est une app pour noter tes entraînements en salle, proposée par son développeur, <strong>MASTEVO</strong>. Contact : <a href="mailto:info@mastevo.app">info@mastevo.app</a>.</p>
+    <p>En téléchargeant ou en utilisant l'app, tu acceptes ces conditions. Si tu n'es pas d'accord, ne l'utilise pas. Les achats se font sur Google Play : ses conditions (les Conditions d'utilisation de Google Play) s'appliquent donc aussi.</p>
+
+    <h2>Ce qu'est MASTEVO</h2>
+    <p>Elle sert à noter tes séries, voir tes records et suivre ta progression. Elle ne demande aucun compte : tout ce que tu notes est enregistré sur ton téléphone (la <a href="/privacy/#fr">politique de confidentialité</a> l'explique). Il te faut un téléphone Android compatible et, pour acheter Pro, un compte Google Play.</p>
+
+    <h2>Santé et sécurité</h2>
+    <p><strong>MASTEVO n'est pas un service médical et ne remplace pas un professionnel.</strong></p>
+    <ul>
+      <li>Les chiffres que calcule l'app (maximums estimés comme le 1RM, suggestions de poids et de répétitions, l'alerte « Sans progrès » et ses explications, le calculateur de disques ou les moyennes de cardio) sont des estimations à partir de ce que tu notes. Ils peuvent ne pas être exacts.</li>
+      <li>Écoute ton corps, échauffe-toi, soigne ta technique et ne soulève pas de charges que tu ne contrôles pas. En cas de blessure, de maladie ou de doute, demande d'abord l'avis d'un médecin ou d'un coach qualifié.</li>
+      <li>Tu t'entraînes sous ta propre responsabilité.</li>
+      <li>MASTEVO n'est pas destinée aux moins de 16 ans.</li>
+    </ul>
+
+    <h2>Gratuit et MASTEVO Pro</h2>
+    <p>La version gratuite n'expire pas et permet, entre autres, de noter tes entraînements, de voir tes records, ton historique et ta progression des 30 derniers jours. MASTEVO Pro débloque des fonctions en plus, comme ta progression depuis le premier jour, savoir pourquoi tu stagnes, les sauvegardes automatiques, les réglages propres à chaque exercice, plus de thèmes et des programmes sans limite. La liste à jour de ce qui est gratuit et de ce qui est Pro se trouve toujours dans la fenêtre Pro de l'app.</p>
+    <ul>
+      <li><strong>Mensuel et annuel :</strong> des abonnements qui se renouvellent seuls à la fin de chaque période, au même prix, jusqu'à ce que tu les résilies.</li>
+      <li><strong>À vie :</strong> un seul paiement qui te donne Pro pour toujours, sans renouvellement. « Pour toujours » signifie tant que MASTEVO existe, avec le même compte Google que celui de l'achat.</li>
+    </ul>
+    <p>Google Play t'affiche les prix dans ta devise, taxes applicables comprises, avant que tu confirmes l'achat. Le prix que tu paies est celui que tu vois à ce moment-là.</p>
+    <p><strong>Offres.</strong> Il peut y avoir des prix réduits pour une durée limitée, comme l'offre de lancement de l'offre à vie (jusqu'au 31 mars 2027). À la fin d'une offre, ceux qui ont déjà acheté gardent leur achat, et ceux qui achètent ensuite paient le prix normal.</p>
+    <p>Si une offre comprend un essai gratuit, la fenêtre Pro et Google Play t'indiquent combien de jours il dure ; si tu ne le résilies pas avant la fin, le paiement commence.</p>
+
+    <h2>Paiement, renouvellement et résiliation</h2>
+    <ul>
+      <li>C'est Google Play qui débite, avec le moyen de paiement de ton compte. Nous ne voyons jamais tes données de paiement.</li>
+      <li>Les abonnements se renouvellent automatiquement et sont débités au début de chaque période.</li>
+      <li>Tu peux résilier quand tu veux dans Google Play › Paiements et abonnements › Abonnements, ou avec « Gérer l'abonnement » dans la fenêtre Pro. Après la résiliation, tu gardes Pro jusqu'à la fin de la période payée, puis l'abonnement n'est pas renouvelé. Supprimer l'app ne résilie pas l'abonnement.</li>
+      <li>Si nous changeons le prix d'un abonnement, Google Play te prévient avant qu'il s'applique, et tu peux le résilier.</li>
+    </ul>
+
+    <h2>Changer d'offre</h2>
+    <ul>
+      <li><strong>Du mensuel à l'annuel :</strong> l'année est débitée le jour même, et les jours restants de ton mois s'ajoutent à la fin.</li>
+      <li><strong>De l'annuel au mensuel :</strong> tu gardes l'annuel jusqu'à sa fin ; le mensuel commence ce jour-là. Rien n'est débité au moment du changement.</li>
+      <li><strong>D'un abonnement à l'offre à vie :</strong> c'est un achat séparé. Ensuite, tu dois résilier l'abonnement dans Google Play pour qu'il ne se renouvelle pas ; ce que tu as déjà payé n'est pas remboursé automatiquement.</li>
+    </ul>
+
+    <h2>Remboursements et droits</h2>
+    <ul>
+      <li>Les remboursements des achats faits sur Google Play se demandent sur Google Play, selon sa politique de remboursement : dans les 48 premières heures, la demande y suffit généralement. Passé ce délai, ou si quelque chose ne fonctionne pas, écris-nous à <a href="mailto:info@mastevo.app">info@mastevo.app</a> avec le numéro de commande (il commence par « GPA. ») et l'ID d'assistance que tu trouveras dans Paramètres › MASTEVO, et nous étudierons ta demande.</li>
+      <li>Si tu as payé et que tu n'as pas Pro, touche « Restaurer l'achat » dans la fenêtre Pro avec le même compte Google. Si ça ne marche toujours pas, écris-nous avec le numéro de commande : nous t'activerons Pro ou nous te rembourserons.</li>
+      <li><strong>Droit de rétractation.</strong> Pro est un contenu numérique activé immédiatement. Si tu es consommateur dans l'Union européenne, tu disposes de 14 jours pour te rétracter, sauf si, au moment de l'achat, tu as expressément accepté que Pro soit activé tout de suite et reconnu perdre ainsi ce droit, comme le prévoit la loi.</li>
+      <li>Si tu es consommateur, tu conserves tous les droits que te donne la loi de ton pays, y compris la garantie que Pro fonctionne comme décrit. Rien dans ces conditions ne les limite.</li>
+    </ul>
+
+    <h2>Tes données et sauvegardes</h2>
+    <ul>
+      <li>Tes entraînements sont uniquement sur ton téléphone, et nous n'en avons aucune copie. Si tu perds ton téléphone, l'effaces ou désinstalles l'app sans sauvegarde, nous ne pourrons pas les récupérer. Fais des sauvegardes régulièrement (manuelles gratuitement, automatiques avec Pro) et garde-les en lieu sûr.</li>
+      <li>Si tu n'as plus Pro, rien n'est supprimé : les fonctions Pro se verrouillent de nouveau, mais tes données restent et réapparaissent si tu reviens à Pro.</li>
+      <li>L'import depuis d'autres apps (Strong, Hevy ou FitNotes) est une aide : selon le fichier, certaines données peuvent ne pas être reprises à l'identique. Ces noms sont des marques de leurs propriétaires ; MASTEVO n'a aucun lien avec eux.</li>
+    </ul>
+
+    <h2>Utilisation de l'app</h2>
+    <p>Nous t'autorisons à utiliser MASTEVO sur tes appareils, pour ton usage personnel. Cette autorisation n'est ni exclusive ni cessible. Il est interdit de :</p>
+    <ul>
+      <li>copier, modifier, décompiler ou redistribuer l'app, sauf dans la mesure où la loi le permet ;</li>
+      <li>contourner ou désactiver le système d'achat pour utiliser Pro sans le payer ;</li>
+      <li>utiliser l'app à des fins illégales.</li>
+    </ul>
+    <p>Ce que tu notes (tes entraînements, notes et photos) t'appartient.</p>
+
+    <h2>Propriété intellectuelle</h2>
+    <p>Le nom MASTEVO, son logo, le design de l'app et ses textes nous appartiennent. L'app contient aussi des composants de tiers (comme des bibliothèques open source et la police Rubik), qui appartiennent à leurs auteurs et sont utilisés selon leurs licences.</p>
+
+    <h2>Évolution de l'app</h2>
+    <p>Nous améliorons MASTEVO par des mises à jour, et les fonctions peuvent changer. Si nous retirions un jour quelque chose d'important de Pro, nous te préviendrions avant. Si nous arrêtions un jour de proposer MASTEVO, nous l'annoncerions au moins 30 jours à l'avance dans l'app ou sur mastevo.app ; tu pourras toujours exporter tes données en JSON ou CSV.</p>
+    <p>Nous faisons notre possible pour que l'app fonctionne bien, mais nous ne pouvons pas garantir qu'elle soit sans bug ni qu'elle fonctionne sur tous les téléphones.</p>
+
+    <h2>Responsabilité</h2>
+    <p>MASTEVO est fournie en l'état. Dans la mesure permise par la loi, nous ne sommes pas responsables des blessures ou dommages liés à l'entraînement, des décisions prises à partir des chiffres de l'app, ni de la perte de données non sauvegardées. Cela ne limite pas notre responsabilité dans les cas où la loi ne permet pas de la limiter (par exemple, un dommage causé intentionnellement ou par faute lourde), ni tes droits de consommateur.</p>
+
+    <h2>Modification de ces conditions</h2>
+    <p>Si elles changent, nous mettrons à jour cette page et sa date. Si le changement est important, nous le dirons aussi dans l'app ou sur le site avant qu'il s'applique. Si tu n'es pas d'accord, tu peux arrêter d'utiliser l'app et résilier ton abonnement.</p>
+
+    <h2>Loi applicable et réclamations</h2>
+    <p>Ces conditions sont régies par le droit espagnol. Si tu es consommateur, tu es aussi protégé par les règles impératives du pays où tu vis, et tu peux saisir les tribunaux de ton domicile. Avant tout, écris-nous à <a href="mailto:info@mastevo.app">info@mastevo.app</a> : presque tout se règle ainsi.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:info@mastevo.app">info@mastevo.app</a></p>
+  </article>
+
+  <!-- PORTUGUÊS -->
+  <article lang="pt" data-lang="pt" hidden>
+    <h1>Termos de utilização do MASTEVO</h1>
+    <p class="date">Última atualização: 10 de dezembro de 2026</p>
+    <p class="lead">O MASTEVO é grátis para registar os teus treinos. O MASTEVO Pro paga-se no Google Play, cancela-se quando quiseres e, se o deixares, nada é apagado.</p>
+
+    <h2>Quem oferece o MASTEVO</h2>
+    <p>O MASTEVO é uma app para registar treinos de ginásio, oferecida pelo seu programador, <strong>MASTEVO</strong>. Contacto: <a href="mailto:info@mastevo.app">info@mastevo.app</a>.</p>
+    <p>Ao descarregar ou usar a app, aceitas estes termos. Se não concordares, não a uses. As compras fazem-se no Google Play, por isso também se aplicam os seus termos (os Termos de Utilização do Google Play).</p>
+
+    <h2>O que é o MASTEVO</h2>
+    <p>Serve para registar as tuas séries, ver os teus recordes e acompanhar o teu progresso. Não precisa de conta: tudo o que registas fica guardado no teu telemóvel (a <a href="/privacy/#pt">política de privacidade</a> explica-o). Precisas de um telemóvel Android compatível e, para comprar o Pro, de uma conta do Google Play.</p>
+
+    <h2>Saúde e segurança</h2>
+    <p><strong>O MASTEVO não é um serviço médico nem substitui um profissional.</strong></p>
+    <ul>
+      <li>Os números que a app calcula (máximos estimados como o 1RM, sugestões de peso e repetições, o aviso «Sem melhoria» e as suas explicações, a calculadora de discos ou as médias de cardio) são estimativas a partir do que registas. Podem não ser exatos.</li>
+      <li>Ouve o teu corpo, aquece, cuida da técnica e não levantes pesos que não consegues controlar. Se tiveres uma lesão, uma doença ou dúvidas, consulta primeiro um médico ou um treinador qualificado.</li>
+      <li>Treinas sob a tua própria responsabilidade.</li>
+      <li>O MASTEVO não se destina a menores de 16 anos.</li>
+    </ul>
+
+    <h2>Grátis e MASTEVO Pro</h2>
+    <p>A versão grátis não expira e permite, entre outras coisas, registar treinos, ver os teus recordes e o teu histórico, e o teu progresso dos últimos 30 dias. O MASTEVO Pro desbloqueia funções extra, como o teu progresso desde o primeiro dia, saber porque estagnaste, as cópias automáticas, os ajustes próprios de cada exercício, mais temas e rotinas sem limite. A lista atual do que é grátis e do que é Pro está sempre na janela Pro da app.</p>
+    <ul>
+      <li><strong>Mensal e anual:</strong> subscrições que se renovam sozinhas no fim de cada período, ao mesmo preço, até as cancelares.</li>
+      <li><strong>Vitalício:</strong> um só pagamento que te dá o Pro para sempre, sem renovações. «Para sempre» significa enquanto o MASTEVO existir, com a mesma conta Google com que o compraste.</li>
+    </ul>
+    <p>O Google Play mostra-te os preços na tua moeda, com os impostos aplicáveis, antes de confirmares a compra. O preço que pagas é o que vês nesse momento.</p>
+    <p><strong>Ofertas.</strong> Às vezes haverá preços de oferta por tempo limitado, como a oferta de lançamento do vitalício (até 31 de março de 2027). Quando uma oferta acaba, quem já comprou mantém o que comprou, e quem comprar depois paga o preço normal.</p>
+    <p>Se um plano incluir um período grátis, a janela Pro e o Google Play dizem-te quantos dias dura; se não o cancelares antes de acabar, começa a cobrança.</p>
+
+    <h2>Pagamento, renovação e cancelamento</h2>
+    <ul>
+      <li>Quem cobra é o Google Play, com o método de pagamento da tua conta. Nós nunca vemos os teus dados de pagamento.</li>
+      <li>As subscrições renovam-se automaticamente e são cobradas no início de cada período.</li>
+      <li>Podes cancelar quando quiseres no Google Play › Pagamentos e subscrições › Subscrições, ou em «Gerir subscrição» na janela Pro. Ao cancelar, continuas com o Pro até ao fim do período pago e depois não se renova. Apagar a app não cancela a subscrição.</li>
+      <li>Se mudarmos o preço de uma subscrição, o Google Play avisa-te antes de se aplicar, e podes cancelá-la.</li>
+    </ul>
+
+    <h2>Mudar de plano</h2>
+    <ul>
+      <li><strong>De mensal para anual:</strong> o ano é cobrado nesse mesmo dia, e os dias que te faltavam do mês somam-se no fim.</li>
+      <li><strong>De anual para mensal:</strong> continuas com o anual até acabar; nesse dia começa o mensal. Ao mudar não se cobra nada.</li>
+      <li><strong>De uma subscrição para o vitalício:</strong> é uma compra à parte. Depois tens de cancelar a subscrição no Google Play para que não se renove; o que já pagaste por ela não é devolvido automaticamente.</li>
+    </ul>
+
+    <h2>Reembolsos e os teus direitos</h2>
+    <ul>
+      <li>Os reembolsos das compras feitas no Google Play pedem-se no Google Play, segundo a sua política de reembolsos: nas primeiras 48 horas, costuma bastar pedi-lo lá. Depois disso, ou se algo não funcionar, escreve-nos para <a href="mailto:info@mastevo.app">info@mastevo.app</a> com o número da encomenda (começa por «GPA.») e o ID de suporte que vês nas Definições › MASTEVO, e vamos analisar o teu caso.</li>
+      <li>Se pagaste e não tens o Pro, toca em «Restaurar compra» na janela Pro com a mesma conta Google. Se continuar sem funcionar, escreve-nos com o número da encomenda: ativamos-te o Pro ou devolvemos-te o dinheiro.</li>
+      <li><strong>Direito de livre resolução.</strong> O Pro é conteúdo digital que se ativa no momento. Se fores consumidor na União Europeia, tens 14 dias para desistir da compra, salvo se, ao comprar, tiveres aceitado expressamente que o Pro fosse ativado logo e reconhecido que por isso perdes esse direito, como prevê a lei.</li>
+      <li>Se fores consumidor, manténs todos os direitos que a lei do teu país te dá, incluindo a garantia de que o Pro funciona como descrito. Nada nestes termos os limita.</li>
+    </ul>
+
+    <h2>Os teus dados e cópias de segurança</h2>
+    <ul>
+      <li>Os teus treinos estão só no teu telemóvel, e nós não temos nenhuma cópia. Se perderes o telemóvel, o apagares ou desinstalares a app sem uma cópia, não os poderemos recuperar. Faz cópias com regularidade (à mão grátis, automáticas com o Pro) e guarda-as num sítio seguro.</li>
+      <li>Se deixares de ter o Pro, nada é apagado: o que é do Pro volta a ficar bloqueado, mas os teus dados continuam lá e voltam a ver-se se voltares ao Pro.</li>
+      <li>Importar de outras apps (Strong, Hevy ou FitNotes) é uma ajuda: conforme o ficheiro, alguns dados podem não passar exatamente iguais. Esses nomes são marcas dos seus donos; o MASTEVO não tem relação com eles.</li>
+    </ul>
+
+    <h2>Uso da app</h2>
+    <p>Damos-te autorização para usar o MASTEVO nos teus dispositivos, para uso pessoal. Essa autorização não é exclusiva nem transmissível. Não é permitido:</p>
+    <ul>
+      <li>copiar, modificar, descompilar ou redistribuir a app, salvo na medida em que a lei o permita;</li>
+      <li>contornar ou desativar o sistema de compras para usar o Pro sem o pagar;</li>
+      <li>usar a app para algo ilegal.</li>
+    </ul>
+    <p>O que registas (os teus treinos, notas e fotos) é teu.</p>
+
+    <h2>Propriedade intelectual</h2>
+    <p>O nome MASTEVO, o seu logótipo, o design da app e os seus textos são nossos. A app inclui também componentes de terceiros (como bibliotecas de código aberto e o tipo de letra Rubik), que pertencem aos seus autores e são usados segundo as suas licenças.</p>
+
+    <h2>Mudanças na app</h2>
+    <p>Melhoramos o MASTEVO com atualizações, e as funções podem mudar. Se alguma vez retirássemos algo importante do Pro, avisar-te-íamos antes. Se algum dia deixássemos de oferecer o MASTEVO, anunciá-lo-íamos com pelo menos 30 dias de antecedência na app ou em mastevo.app; poderás sempre exportar os teus dados em JSON ou CSV.</p>
+    <p>Fazemos o possível para que a app funcione bem, mas não podemos garantir que não tenha nenhuma falha nem que funcione em todos os telemóveis.</p>
+
+    <h2>Responsabilidade</h2>
+    <p>O MASTEVO é oferecido tal como está. Na medida em que a lei o permita, não respondemos por lesões ou danos causados pelo treino, por decisões tomadas com base nos números da app, nem pela perda de dados de que não tenhas feito cópia. Isto não limita a nossa responsabilidade nos casos em que a lei não permite limitá-la (por exemplo, danos causados com dolo ou negligência grave), nem os teus direitos como consumidor.</p>
+
+    <h2>Alterações a estes termos</h2>
+    <p>Se mudarem, atualizaremos esta página e a sua data. Se a alteração for importante, também o diremos na app ou no site antes de se aplicar. Se não concordares, podes deixar de usar a app e cancelar a tua subscrição.</p>
+
+    <h2>Lei aplicável e reclamações</h2>
+    <p>Estes termos regem-se pela lei espanhola. Se fores consumidor, também te protegem as normas obrigatórias do país onde vives, e podes reclamar nos tribunais do teu domicílio. Antes de mais, escreve-nos para <a href="mailto:info@mastevo.app">info@mastevo.app</a>: quase tudo se resolve assim.</p>
+
+    <h2>Contacto</h2>
+    <p><a href="mailto:info@mastevo.app">info@mastevo.app</a></p>
+  </article>
+
+  <!-- DEUTSCH -->
+  <article lang="de" data-lang="de" hidden>
+    <h1>Nutzungsbedingungen von MASTEVO</h1>
+    <p class="date">Zuletzt aktualisiert: 10. Dezember 2026</p>
+    <p class="lead">MASTEVO ist kostenlos, um deine Trainings einzutragen. MASTEVO Pro bezahlst du über Google Play, du kannst es jederzeit kündigen, und wenn du aufhörst, wird nichts gelöscht.</p>
+
+    <h2>Wer MASTEVO anbietet</h2>
+    <p>MASTEVO ist eine App zum Eintragen von Trainings im Fitnessstudio, angeboten von ihrem Entwickler, <strong>MASTEVO</strong>. Kontakt: <a href="mailto:info@mastevo.app">info@mastevo.app</a>.</p>
+    <p>Mit dem Herunterladen oder Nutzen der App akzeptierst du diese Bedingungen. Wenn du nicht einverstanden bist, nutze sie nicht. Käufe laufen über Google Play, daher gelten auch dessen Bedingungen (die Nutzungsbedingungen von Google Play).</p>
+
+    <h2>Was MASTEVO ist</h2>
+    <p>Du trägst deine Sätze ein, siehst deine Rekorde und verfolgst deinen Fortschritt. Ein Konto ist nicht nötig: Alles, was du einträgst, wird auf deinem Handy gespeichert (die <a href="/privacy/#de">Datenschutzerklärung</a> erklärt es). Du brauchst ein kompatibles Android-Handy und, um Pro zu kaufen, ein Google-Play-Konto.</p>
+
+    <h2>Gesundheit und Sicherheit</h2>
+    <p><strong>MASTEVO ist kein medizinischer Dienst und ersetzt keine Fachperson.</strong></p>
+    <ul>
+      <li>Die Werte, die die App berechnet (geschätzte Maximalwerte wie das 1RM, Vorschläge für Gewicht und Wiederholungen, der Hinweis „Keine Verbesserung“ und seine Erklärungen, der Scheibenrechner oder Cardio-Durchschnitte), sind Schätzungen auf Grundlage deiner Einträge. Sie können ungenau sein.</li>
+      <li>Hör auf deinen Körper, wärm dich auf, achte auf saubere Technik und heb keine Gewichte, die du nicht kontrollierst. Bei Verletzungen, Krankheiten oder Zweifeln hol dir vorher ärztlichen Rat oder den einer qualifizierten Trainingsfachkraft.</li>
+      <li>Du trainierst auf eigene Verantwortung.</li>
+      <li>MASTEVO ist nicht für Personen unter 16 Jahren gedacht.</li>
+    </ul>
+
+    <h2>Kostenlos und MASTEVO Pro</h2>
+    <p>Die kostenlose Version läuft nie ab und bietet unter anderem das Eintragen von Trainings, deine Rekorde, deinen Verlauf und deinen Fortschritt der letzten 30 Tage. MASTEVO Pro schaltet zusätzliche Funktionen frei, etwa deinen Fortschritt seit dem ersten Tag, zu wissen, warum es stockt, automatische Sicherungen, eigene Einstellungen je Übung, mehr Designs und unbegrenzte Routinen. Die aktuelle Liste, was kostenlos und was Pro ist, steht immer im Pro-Fenster der App.</p>
+    <ul>
+      <li><strong>Monatlich und jährlich:</strong> Abos, die sich am Ende jedes Zeitraums zum gleichen Preis automatisch verlängern, bis du kündigst.</li>
+      <li><strong>Lebenslang:</strong> eine einmalige Zahlung, mit der du Pro für immer hast, ohne Verlängerungen. „Für immer“ heißt: solange es MASTEVO gibt, mit demselben Google-Konto, mit dem du gekauft hast.</li>
+    </ul>
+    <p>Google Play zeigt dir die Preise in deiner Währung inklusive anfallender Steuern an, bevor du den Kauf bestätigst. Du zahlst den Preis, den du in diesem Moment siehst.</p>
+    <p><strong>Angebote.</strong> Manchmal gibt es zeitlich begrenzte Angebotspreise, etwa das Einführungsangebot für lebenslang (bis 31. März 2027). Endet ein Angebot, behält, wer schon gekauft hat, seinen Kauf, und wer danach kauft, zahlt den regulären Preis.</p>
+    <p>Enthält ein Plan einen kostenlosen Testzeitraum, sagen dir das Pro-Fenster und Google Play, wie viele Tage er dauert; kündigst du nicht vor seinem Ende, beginnt die Abrechnung.</p>
+
+    <h2>Zahlung, Verlängerung und Kündigung</h2>
+    <ul>
+      <li>Google Play bucht über die Zahlungsmethode deines Kontos ab. Deine Zahlungsdaten sehen wir nie.</li>
+      <li>Abos verlängern sich automatisch und werden zu Beginn jedes Zeitraums abgerechnet.</li>
+      <li>Du kannst jederzeit in Google Play unter Zahlungen und Abos › Abos kündigen oder über „Abo verwalten“ im Pro-Fenster. Nach der Kündigung behältst du Pro bis zum Ende des bezahlten Zeitraums; danach verlängert es sich nicht. Das Löschen der App kündigt das Abo nicht.</li>
+      <li>Ändern wir den Preis eines Abos, informiert dich Google Play, bevor er gilt, und du kannst kündigen.</li>
+    </ul>
+
+    <h2>Plan wechseln</h2>
+    <ul>
+      <li><strong>Von monatlich zu jährlich:</strong> Das Jahr wird noch am selben Tag abgerechnet, und die restlichen Tage deines Monats kommen am Ende dazu.</li>
+      <li><strong>Von jährlich zu monatlich:</strong> Du behältst jährlich bis zum Ende; an diesem Tag beginnt monatlich. Beim Wechsel wird nichts abgerechnet.</li>
+      <li><strong>Von einem Abo zu lebenslang:</strong> Das ist ein separater Kauf. Danach musst du das Abo in Google Play kündigen, damit es sich nicht verlängert; was du dafür schon bezahlt hast, wird nicht automatisch erstattet.</li>
+    </ul>
+
+    <h2>Erstattungen und deine Rechte</h2>
+    <ul>
+      <li>Erstattungen für Käufe über Google Play beantragst du bei Google Play nach dessen Erstattungsrichtlinien: In den ersten 48 Stunden reicht meist ein Antrag dort. Danach oder wenn etwas nicht funktioniert, schreib uns an <a href="mailto:info@mastevo.app">info@mastevo.app</a> mit der Bestellnummer (sie beginnt mit „GPA.“) und der Support-ID aus Einstellungen › MASTEVO, und wir prüfen deinen Fall.</li>
+      <li>Hast du bezahlt und kein Pro, tippe im Pro-Fenster mit demselben Google-Konto auf „Kauf wiederherstellen“. Klappt es dann noch nicht, schreib uns mit der Bestellnummer: Wir schalten dir Pro frei oder erstatten dir das Geld.</li>
+      <li><strong>Widerrufsrecht.</strong> Pro ist ein digitaler Inhalt, der sofort freigeschaltet wird. Bist du Verbraucherin oder Verbraucher in der Europäischen Union, kannst du den Kauf innerhalb von 14 Tagen widerrufen, es sei denn, du hast beim Kauf ausdrücklich zugestimmt, dass Pro sofort freigeschaltet wird, und bestätigt, dass du dadurch dieses Recht verlierst, wie es das Gesetz vorsieht.</li>
+      <li>Als Verbraucherin oder Verbraucher behältst du alle Rechte, die dir das Recht deines Landes gibt, auch die Gewährleistung, dass Pro wie beschrieben funktioniert. Nichts in diesen Bedingungen schränkt sie ein.</li>
+    </ul>
+
+    <h2>Deine Daten und Sicherungen</h2>
+    <ul>
+      <li>Deine Trainings liegen nur auf deinem Handy, und wir haben keine Kopie. Verlierst du dein Handy, setzt es zurück oder deinstallierst die App ohne Sicherung, können wir sie nicht wiederherstellen. Erstelle regelmäßig Sicherungen (von Hand kostenlos, automatisch mit Pro) und bewahre sie sicher auf.</li>
+      <li>Hast du kein Pro mehr, wird nichts gelöscht: Die Pro-Funktionen sind wieder gesperrt, aber deine Daten bleiben und sind wieder sichtbar, wenn du zu Pro zurückkehrst.</li>
+      <li>Der Import aus anderen Apps (Strong, Hevy oder FitNotes) ist eine Hilfe: Je nach Datei werden manche Daten vielleicht nicht genau gleich übernommen. Diese Namen sind Marken ihrer Inhaber; MASTEVO steht in keiner Verbindung zu ihnen.</li>
+    </ul>
+
+    <h2>Nutzung der App</h2>
+    <p>Wir erlauben dir, MASTEVO auf deinen Geräten für deinen persönlichen Gebrauch zu nutzen. Diese Erlaubnis ist nicht exklusiv und nicht übertragbar. Nicht erlaubt ist:</p>
+    <ul>
+      <li>die App zu kopieren, zu verändern, zu dekompilieren oder weiterzuverbreiten, soweit das Gesetz es nicht erlaubt;</li>
+      <li>das Kaufsystem zu umgehen oder abzuschalten, um Pro ohne Bezahlung zu nutzen;</li>
+      <li>die App für etwas Illegales zu nutzen.</li>
+    </ul>
+    <p>Was du einträgst (deine Trainings, Notizen und Fotos), gehört dir.</p>
+
+    <h2>Geistiges Eigentum</h2>
+    <p>Der Name MASTEVO, sein Logo, das Design der App und ihre Texte gehören uns. Die App enthält außerdem Bestandteile Dritter (etwa Open-Source-Bibliotheken und die Schrift Rubik), die ihren Urheberinnen und Urhebern gehören und gemäß ihren Lizenzen genutzt werden.</p>
+
+    <h2>Änderungen an der App</h2>
+    <p>Wir verbessern MASTEVO mit Updates, und Funktionen können sich ändern. Sollten wir jemals etwas Wichtiges aus Pro entfernen, sagen wir es dir vorher. Sollten wir MASTEVO eines Tages nicht mehr anbieten, kündigen wir das mindestens 30 Tage vorher in der App oder auf mastevo.app an; deine Daten kannst du jederzeit als JSON oder CSV exportieren.</p>
+    <p>Wir tun alles dafür, dass die App gut funktioniert, können aber nicht garantieren, dass sie fehlerfrei ist oder auf jedem Handy läuft.</p>
+
+    <h2>Haftung</h2>
+    <p>MASTEVO wird so bereitgestellt, wie es ist. Soweit gesetzlich zulässig, haften wir nicht für Verletzungen oder Schäden durch das Training, für Entscheidungen auf Grundlage der Werte der App oder für den Verlust von Daten, die du nicht gesichert hast. Das schränkt unsere Haftung nicht ein, wo das Gesetz es nicht erlaubt (etwa bei Vorsatz oder grober Fahrlässigkeit), und auch nicht deine Rechte als Verbraucherin oder Verbraucher.</p>
+
+    <h2>Änderungen dieser Bedingungen</h2>
+    <p>Ändern sie sich, aktualisieren wir diese Seite und ihr Datum. Bei wichtigen Änderungen sagen wir es außerdem vorher in der App oder auf der Website. Bist du nicht einverstanden, kannst du die App nicht mehr nutzen und dein Abo kündigen.</p>
+
+    <h2>Anwendbares Recht und Beschwerden</h2>
+    <p>Für diese Bedingungen gilt spanisches Recht. Als Verbraucherin oder Verbraucher schützen dich zusätzlich die zwingenden Vorschriften des Landes, in dem du lebst, und du kannst dich an die Gerichte an deinem Wohnort wenden. Schreib uns aber zuerst an <a href="mailto:info@mastevo.app">info@mastevo.app</a>: Fast alles lässt sich so klären.</p>
+
+    <h2>Kontakt</h2>
+    <p><a href="mailto:info@mastevo.app">info@mastevo.app</a></p>
+  </article>
+
+  <footer>MASTEVO · <a href="/">mastevo.app</a> · <a href="mailto:info@mastevo.app">info@mastevo.app</a><br><span id="rights">© 2026 MASTEVO. All rights reserved.</span></footer>
+</div>
+<script>
+  (function () {
+    // /terms/ abre en inglés y /terminos/ en español; #en, #fr... o los botones lo cambian.
+    var DEFAULT_LANG = "en";
+    var langs = ["es", "en", "fr", "pt", "de"];
+    var rights = { es: "Todos los derechos reservados.", en: "All rights reserved.", fr: "Tous droits réservés.", pt: "Todos os direitos reservados.", de: "Alle Rechte vorbehalten." };
+    var titles = { es: "Términos de uso", en: "Terms of Use", fr: "Conditions d'utilisation", pt: "Termos de utilização", de: "Nutzungsbedingungen" };
+    function pick() {
+      var hash = (location.hash || "").replace("#", "");
+      return langs.indexOf(hash) >= 0 ? hash : DEFAULT_LANG;
+    }
+    function show(lang) {
+      document.querySelectorAll("article[data-lang]").forEach(function (a) { a.hidden = a.getAttribute("data-lang") !== lang; });
+      document.querySelectorAll(".langs button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang)); });
+      document.documentElement.lang = lang;
+      document.title = "MASTEVO · " + titles[lang];
+      document.getElementById("rights").textContent = "© 2026 MASTEVO. " + rights[lang];
+    }
+    document.querySelectorAll(".langs button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var lang = b.getAttribute("data-lang");
+        history.replaceState(null, "", "#" + lang);
+        show(lang);
+      });
+    });
+    window.addEventListener("hashchange", function () { show(pick()); });
+    show(pick());
+  })();
+</script>
+</body>
+</html>
