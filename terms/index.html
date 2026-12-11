@@ -49,11 +49,17 @@
   .date { color: var(--tenue); font-size: 14px; margin: 0 0 24px; }
   .lead { font-size: 18px; color: var(--hueso); margin: 0 0 28px; padding: 16px 18px; background: var(--tarjeta); border-radius: 14px; border-left: 3px solid var(--optimo); }
   h2 { font-size: 18px; margin: 32px 0 8px; }
-  p, li { color: var(--suave); }
+  p, li { color: var(--suave); text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+  .date { text-align: left; }
   ul { padding-left: 20px; margin: 8px 0; }
   li { margin: 4px 0; }
   strong { color: var(--hueso); font-weight: 600; }
   a { color: var(--optimo); }
+  .pages { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: -10px 0 26px; padding-bottom: 14px; border-bottom: 1px solid var(--linea); font-size: 15px; font-weight: 500; }
+  .pages a { color: var(--suave); text-decoration: none; padding: 2px 0; }
+  .pages a:hover, .pages a:focus-visible { color: var(--hueso); }
+  .pages a[aria-current="page"] { color: var(--hueso); text-decoration: underline; text-decoration-color: var(--record); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+  footer a { color: var(--suave); }
   footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--linea); color: var(--tenue); font-size: 14px; }
   [hidden] { display: none !important; }
 </style>
@@ -82,6 +88,11 @@
       <button type="button" data-lang="de">Deutsch</button>
     </nav>
   </header>
+  <nav class="pages" aria-label="MASTEVO">
+    <a data-nav="home" href="/">← Home</a>
+    <a data-nav="privacy" href="/privacy/#en">Privacy</a>
+    <a data-nav="terms" href="/terms/#en" aria-current="page">Terms</a>
+  </nav>
 
   <!-- ESPAÑOL -->
   <article lang="es" data-lang="es" hidden>
@@ -538,7 +549,7 @@
     <p><a href="mailto:info@mastevo.app">info@mastevo.app</a></p>
   </article>
 
-  <footer>MASTEVO · <a href="/">mastevo.app</a> · <a href="mailto:info@mastevo.app">info@mastevo.app</a><br><span id="rights">© 2026 MASTEVO. All rights reserved.</span></footer>
+  <footer>MASTEVO · <a data-nav="home" href="/">mastevo.app</a> · <a data-nav="privacy" href="/privacy/#en">Privacy</a> · <a data-nav="terms" href="/terms/#en">Terms</a> · <a href="mailto:info@mastevo.app">info@mastevo.app</a><br><span id="rights">© 2026 MASTEVO. All rights reserved.</span></footer>
 </div>
 <script>
   (function () {
@@ -547,6 +558,13 @@
     var langs = ["es", "en", "fr", "pt", "de"];
     var rights = { es: "Todos los derechos reservados.", en: "All rights reserved.", fr: "Tous droits réservés.", pt: "Todos os direitos reservados.", de: "Alle Rechte vorbehalten." };
     var titles = { es: "Términos de uso", en: "Terms of Use", fr: "Conditions d'utilisation", pt: "Termos de utilização", de: "Nutzungsbedingungen" };
+    var navLabels = {
+      es: { home: "Inicio", privacy: "Privacidad", terms: "Términos" },
+      en: { home: "Home", privacy: "Privacy", terms: "Terms" },
+      fr: { home: "Accueil", privacy: "Confidentialité", terms: "Conditions" },
+      pt: { home: "Início", privacy: "Privacidade", terms: "Termos" },
+      de: { home: "Startseite", privacy: "Datenschutz", terms: "Nutzungsbedingungen" }
+    };
     function pick() {
       var hash = (location.hash || "").replace("#", "");
       return langs.indexOf(hash) >= 0 ? hash : DEFAULT_LANG;
@@ -557,6 +575,15 @@
       document.documentElement.lang = lang;
       document.title = "MASTEVO · " + titles[lang];
       document.getElementById("rights").textContent = "© 2026 MASTEVO. " + rights[lang];
+      var nav = navLabels[lang];
+      document.querySelectorAll("a[data-nav]").forEach(function (a) {
+        var key = a.getAttribute("data-nav");
+        // La portada existe en inglés (/) y en español (/es/).
+        a.href = key === "home" ? (lang === "es" ? "/es/" : "/") : "/" + key + "/#" + lang;
+        if (a.closest(".pages")) a.textContent = key === "home" ? "← " + nav.home : nav[key];
+        else if (key !== "home") a.textContent = nav[key];
+      });
+      document.querySelector("a.brand").href = lang === "es" ? "/es/" : "/";
     }
     document.querySelectorAll(".langs button").forEach(function (b) {
       b.addEventListener("click", function () {

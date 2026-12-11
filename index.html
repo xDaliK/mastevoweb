@@ -347,6 +347,10 @@
      (encima de la gráfica, con un halo del fondo para que se lea). */
   .rights { position: absolute; z-index: 4; right: var(--pad); bottom: max(calc(var(--pad) * 0.3), env(safe-area-inset-bottom, 0px)); font-size: clamp(10.5px, 0.8vw, 12px); color: var(--tenue); white-space: nowrap; text-shadow: 0 0 6px var(--grafito), 0 0 3px var(--grafito), 0 0 1px var(--grafito); }
 
+  /* En móviles estrechos, «Todos los derechos reservados» se quita para que
+     Privacidad y Términos quepan siempre dentro de la pantalla. */
+  @media (max-width: 420px) { .rights .rr { display: none; } }
+
   /* Móvil: el dibujo va un pelín más rápido y todo lo que depende de él, con él. */
   @media (max-aspect-ratio: 1/1) {
     .plot svg { animation-duration: 7.64s; }
@@ -487,7 +491,7 @@
       </span>
     </nav>
   </div>
-  <small class="rights"><a class="privacy" href="/privacy/">Privacy</a> · <a class="privacy" href="/terms/">Terms</a> · © 2026 MASTEVO. All rights reserved.</small>
+  <small class="rights"><a class="privacy" href="/privacy/">Privacy</a> · <a class="privacy" href="/terms/">Terms</a> · © 2026 MASTEVO.<span class="rr"> All rights reserved.</span></small>
 </main>
 <script>
 (function () {
