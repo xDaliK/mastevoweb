@@ -756,6 +756,22 @@ a.top-cta { color: var(--on-red); background: var(--red); text-decoration: none;
     }
     return d;
   };
+  // Curva fluida para móvil: entre dos puntos la línea se aparta un poco y vuelve.
+  // Sale y llega en vertical y sin curvatura, así enlaza con la recta sin que se note.
+  const S = (t) => t * t * t * (t * (t * 6 - 15) + 10);
+  const B = (t) => 64 * Math.pow(t * (1 - t), 3);
+  const fluid = (p, amp) => {
+    let d = `M${p[0][0].toFixed(1)},${p[0][1].toFixed(1)}`;
+    for (let i = 0; i < p.length - 1; i++) {
+      const [xa, ya] = p[i], [xb, yb] = p[i + 1], a = amp[i] || 0;
+      const n = Math.max(2, Math.ceil(Math.abs(yb - ya) / 5));
+      for (let k = 1; k <= n; k++) {
+        const t = k / n;
+        d += ` L${(xa + (xb - xa) * S(t) + a * B(t)).toFixed(1)},${(ya + (yb - ya) * t).toFixed(1)}`;
+      }
+    }
+    return d;
+  };
   const centre = (el, box) => {
     const b = el.getBoundingClientRect();
     return [b.left + b.width / 2 - box.left, b.top + b.height / 2 - box.top];
@@ -778,8 +794,13 @@ a.top-cta { color: var(--on-red); background: var(--red); text-decoration: none;
       if (!nodes.length) return;
       const x0 = nodes[0][0];
       lane._start = [box.left + x0, box.top + H];
-      const pts = [[x0, H]];
-      let prev = [x0, H];
+      if (innerWidth <= 980) {
+        path.setAttribute("d", fluid([[x0, H], ...nodes], nodes.map((_, i) => (red ? 1 : -1) * (i % 2 ? 4 : 8))));
+        return;
+      }
+      // Arranca en vertical, para enlazar sin pico con el raíl que sigue bajando.
+      const pts = [[x0, H], [x0, H - Math.min(24, (H - nodes[0][1]) * 0.25)]];
+      let prev = pts[1];
       nodes.forEach((p, i) => {
         const out = (red ? 1 : -1) * (3 + (i % 2) * 4);
         pts.push([p[0] + out, prev[1] + (p[1] - prev[1]) * 0.55]);
@@ -838,15 +859,24 @@ a.top-cta { color: var(--on-red); background: var(--red); text-decoration: none;
         pts = [st, [st[0], st[1] + (yb - st[1]) * 0.3], [(st[0] + x) / 2, st[1] + (yb - st[1]) * 0.65], [x, yb]];
         prevY = yb;
       }
-      mine.forEach((m, i) => {
-        const w = WOB[(i + li * 3) % WOB.length] * (narrow ? 0.35 : 1) * (lane === "red" ? 1 : -1);
-        pts.push([x + w * 0.7, prevY + (m.y - prevY) * 0.5]);
-        pts.push([x, m.y]);
-        prevY = m.y;
-      });
-      pts.push([x + (lane === "red" ? 8 : -8) * (narrow ? 0.4 : 1), prevY + (H - prevY) * 0.5]);
-      pts.push([x, H]);
-      const d = smooth(pts);
+      const sign = lane === "red" ? 1 : -1;
+      let d;
+      if (narrow) {
+        // Móvil: ondas suaves entre número y número, sin esquinas al volver a la recta.
+        const fp = [[x, st && st[1] < 0 ? st[1] : 0], ...mine.map((m) => [x, m.y]), [x, H]];
+        const amp = fp.slice(1).map((_, i) => sign * WOB[(i + li * 3) % WOB.length] * 0.5);
+        d = fluid(fp, amp);
+      } else {
+        mine.forEach((m, i) => {
+          const w = WOB[(i + li * 3) % WOB.length] * sign;
+          pts.push([x + w * 0.7, prevY + (m.y - prevY) * 0.5]);
+          pts.push([x, m.y]);
+          prevY = m.y;
+        });
+        pts.push([x + 8 * sign, prevY + (H - prevY) * 0.5]);
+        pts.push([x, H]);
+        d = smooth(pts);
+      }
       const track = document.createElementNS(NS, "path");
       track.setAttribute("class", "rail-track");
       track.setAttribute("d", d);
